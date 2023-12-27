@@ -1,6 +1,5 @@
 .encryptedKey.json
 node_modules
-.env
 coverage
 coverage.json
 typechain
@@ -12,3 +11,8 @@ gas-report.txt
 typechain-types
 gas-report.txt 
 package-lock.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+branch_structure.json
+config.bat
